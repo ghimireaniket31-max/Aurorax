@@ -1,6 +1,6 @@
 // AuroraX Paste — configure your Supabase project in the two values below.
-const SUPABASE_URL = "YOUR_SUPABASE_PROJECT_URL";
-const SUPABASE_ANON_KEY = "YOUR_SUPABASE_ANON_PUBLIC_KEY";
+const SUPABASE_URL = "https://xbyauhlrsswqcutpfxel.supabase.co";
+const SUPABASE_ANON_KEY = "sb_publishable_sfXFfnAefSLqPvkBwMgpKA_BvT_ZEQZ";
 const BUCKET = "aurorax-pastes";
 const MAX_FILE_BYTES = 20 * 1024 * 1024;
 
