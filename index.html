@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#100909">
+  <title>AuroraX Paste — Share code & files</title>
+  <meta name="description" content="AuroraX Paste — simple, fast code and file sharing.">
+  <link rel="stylesheet" href="styles.css">
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+</head>
+<body>
+  <div class="ambient ambient-one"></div><div class="ambient ambient-two"></div>
+  <header class="topbar wrap">
+    <a class="brand" href="./"><span class="brand-mark">AX</span><span>AuroraX <b>Paste</b></span></a>
+    <nav><a href="#create">Create</a><a href="#features">Features</a><a href="https://github.com/" target="_blank" rel="noreferrer">GitHub ↗</a></nav>
+    <span class="status"><i></i> Ready to share</span>
+  </header>
+
+  <main class="wrap">
+    <section class="hero">
+      <div class="eyebrow"><span></span> THE NEXT-GEN PASTE SPACE</div>
+      <h1>Your code.<br><em>Your space.</em></h1>
+      <p class="hero-copy">Share scripts, snippets and files in seconds. No account. No friction. Just paste and go.</p>
+      <div class="hero-actions"><a class="btn btn-primary" href="#create">Create a paste <span>↗</span></a><span class="limit-note">UP TO <b>20 MB</b> PER FILE</span></div>
+      <div class="hero-orbit orbit-a"></div><div class="hero-orbit orbit-b"></div>
+      <div class="hero-stamp">AX<span>SHARE</span></div>
+    </section>
+
+    <section id="create" class="workspace">
+      <div class="section-heading"><div><div class="eyebrow">CREATE SOMETHING</div><h2>New <em>paste</em></h2></div><span class="privacy-label"><span>●</span> No login required</span></div>
+      <div class="editor-card">
+        <div class="tabs"><button class="tab active" data-mode="text">⌘&nbsp; Code / Text</button><button class="tab" data-mode="file">↑&nbsp; Upload file</button><span class="tab-spacer"></span><span class="secure-label">● PUBLIC LINK</span></div>
+        <form id="paste-form">
+          <label class="field-label" for="paste-title">TITLE <span>OPTIONAL</span></label>
+          <input id="paste-title" class="title-input" maxlength="100" placeholder="e.g. My awesome Lua script">
+          <div id="text-panel">
+            <div class="editor-toolbar"><label for="paste-language">LANGUAGE</label><select id="paste-language">
+              <option value="lua">Lua</option><option value="luau">Luau</option><option value="text">Plain text</option><option value="javascript">JavaScript</option><option value="python">Python</option><option value="json">JSON</option><option value="html">HTML</option><option value="css">CSS</option><option value="other">Other</option>
+            </select><span class="editor-hint">Paste your code below</span></div>
+            <textarea id="paste-content" spellcheck="false" placeholder="-- Welcome to AuroraX Paste&#10;print('Hello, world!')"></textarea>
+          </div>
+          <div id="file-panel" class="file-panel hidden">
+            <label class="dropzone" for="file-input"><span class="upload-icon">↑</span><b>Drop a file here or <u>browse</u></b><small>Any file type · Maximum size 20 MB</small><span id="file-name" class="file-name">No file selected</span></label>
+            <input id="file-input" type="file" hidden>
+          </div>
+          <div class="form-bottom"><span id="size-info">0 characters</span><button id="submit-btn" class="btn btn-primary" type="submit">Create paste <span>↗</span></button></div>
+        </form>
+      </div>
+      <div id="result" class="result-card hidden" aria-live="polite"></div>
+      <p class="fine-print">By uploading, you confirm you have the right to share the content. Public links can be viewed by anyone who has the link.</p>
+    </section>
+
+    <section id="features" class="features">
+      <div class="eyebrow">BUILT FOR SHARING</div><h2>Small details.<br><em>Big convenience.</em></h2>
+      <div class="feature-grid">
+        <article><span class="feature-icon">⌘</span><h3>Code-friendly</h3><p>Share Lua, Luau, JavaScript, Python, JSON and plain text.</p></article>
+        <article><span class="feature-icon">↑</span><h3>File uploads</h3><p>Upload files up to 20 MB each and share a direct link.</p></article>
+        <article><span class="feature-icon">↗</span><h3>Instant raw links</h3><p>Get a direct URL that can be opened or fetched by other tools.</p></article>
+      </div>
+    </section>
+  </main>
+  <footer class="wrap footer"><a class="brand" href="./"><span class="brand-mark">AX</span><span>AuroraX <b>Paste</b></span></a><span>Made for creators. Share responsibly.</span></footer>
+  <script src="app.js"></script>
+</body>
+</html>
